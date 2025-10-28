@@ -1,0 +1,11 @@
+# GA TSP parameters (YAML)
+n_cities: 9
+pop_size: 200
+generations: 1000
+elite_frac: 0.05
+mutation_rate: 0.02
+tournament_size: 5
+selection_method: tournament
+do_bruteforce: true
+max_bruteforce_cities: 10
+random_seed: 42
